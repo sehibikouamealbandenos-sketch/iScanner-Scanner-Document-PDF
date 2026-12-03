@@ -1,0 +1,6 @@
+{
+  "name": "iScanner",
+  "description": "Application intelligente de numérisation de documents, filtres d'image, signature PDF, extraction OCR et outils de vision IA.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
